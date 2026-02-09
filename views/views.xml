@@ -1,0 +1,60 @@
+<odoo>
+  <data>
+    <!-- explicit list view definition -->
+<!--
+    <record model="ir.ui.view" id="facturae_sge.list">
+      <field name="name">facturae_sge list</field>
+      <field name="model">facturae_sge.facturae_sge</field>
+      <field name="arch" type="xml">
+        <list>
+          <field name="name"/>
+          <field name="value"/>
+          <field name="value2"/>
+        </list>
+      </field>
+    </record>
+-->
+
+    <!-- actions opening views on models -->
+<!--
+    <record model="ir.actions.act_window" id="facturae_sge.action_window">
+      <field name="name">facturae_sge window</field>
+      <field name="res_model">facturae_sge.facturae_sge</field>
+      <field name="view_mode">list,form</field>
+    </record>
+-->
+
+    <!-- server action to the one above -->
+<!--
+    <record model="ir.actions.server" id="facturae_sge.action_server">
+      <field name="name">facturae_sge server</field>
+      <field name="model_id" ref="model_facturae_sge_facturae_sge"/>
+      <field name="state">code</field>
+      <field name="code">
+        action = {
+          "type": "ir.actions.act_window",
+          "view_mode": "list,form",
+          "res_model": model._name,
+        }
+      </field>
+    </record>
+-->
+
+    <!-- Top menu item -->
+<!--
+    <menuitem name="facturae_sge" id="facturae_sge.menu_root"/>
+-->
+    <!-- menu categories -->
+<!--
+    <menuitem name="Menu 1" id="facturae_sge.menu_1" parent="facturae_sge.menu_root"/>
+    <menuitem name="Menu 2" id="facturae_sge.menu_2" parent="facturae_sge.menu_root"/>
+-->
+    <!-- actions -->
+<!--
+    <menuitem name="List" id="facturae_sge.menu_1_list" parent="facturae_sge.menu_1"
+              action="facturae_sge.action_window"/>
+    <menuitem name="Server to list" id="facturae_sge" parent="facturae_sge.menu_2"
+              action="facturae_sge.action_server"/>
+-->
+  </data>
+</odoo>
